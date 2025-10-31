@@ -31,6 +31,7 @@ TeamCity|Yes|Yes
 Namespace|Method|Options|Notes
 ---------|------|-------|-----
 AssemblyUpdater|Update|`filePath`, `attributes`|See `AssemblyInfo` for updatable fields.
+Crypto|GetFileHash|`filePath`|Calculates SHA256 Hash
 Io|CleanDirectory|`path`|If the directory does not exist, it is created.
 Io|Copy|`file`, `destination`|If the `destination` doesn't exist, it is created.
 Io|Copy|`destination`, `files[]`|If the `destination` doesn't exist, it is created.
@@ -39,6 +40,11 @@ Io|DeleteFile|`file`|
 Io|DeleteFiles|`files`|
 Io|DeleteDirectory|`directory`|
 Io|GetAllFilesMatching|`path`, `pattern`|Uses `Directory.EnumerateFiles`
+Io|WriteTextFile|`path`, `contents`|
 MsBuild|Clean|`solutionPath`, `configuration`, `platform`|
 MsBuild|Run|`solutionPath`, `configuration`, `platform`, `target`, `optimize`, `outputDir`, `args`
+MSpect|FindRunner|`mspecPath`|Recursively searches for mspec console runner in given path
+MSpect|RunTests|`assemblies`, `outputDirectory`, `options`, `continueOnFailedTest`|Runs Machine.Specifications tests in given assemblies
+NUnit|FindRunner|`nunitPath`|Recursively searches for nunit console runner in given path
+NUnit|RunTests|`assemblies`, `outputDirectory`, `options`, `continueOnFailedTest`|Runs NUnit tests in given assemblies
 Process|Run|`command`, `arguments`, `workingDirectory`, `validExitCodes[]`|
