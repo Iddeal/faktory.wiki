@@ -47,4 +47,4 @@ MSpect|FindRunner|`mspecPath`|Recursively searches for mspec console runner in g
 MSpect|RunTests|`assemblies`, `outputDirectory`, `options`, `continueOnFailedTest`|Runs Machine.Specifications tests in given assemblies
 NUnit|FindRunner|`nunitPath`|Recursively searches for nunit console runner in given path
 NUnit|RunTests|`assemblies`, `outputDirectory`, `options`, `continueOnFailedTest`|Runs NUnit tests in given assemblies
-Process|Run|`command`, `arguments`, `workingDirectory`, `validExitCodes[]`|
+Process|Run|`command`, `arguments`, `workingDirectory`, `maskArguments`, `validExitCodes[]`|
